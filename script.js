@@ -1,5 +1,5 @@
 // Update this before publishing so the contact form opens an email to the right address.
-const CONTACT_EMAIL = "YOUR_EMAIL_ADDRESS";
+const CONTACT_EMAIL = "cmanutanthakkar@gmail.com";
 
 document.querySelectorAll("[data-year]").forEach((element) => {
   element.textContent = new Date().getFullYear();
